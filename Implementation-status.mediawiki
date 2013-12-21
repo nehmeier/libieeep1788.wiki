@@ -3,5 +3,5 @@
 |-
 |Bread     ||Pie
 |-
-|Butter    || style="color:green; background-color:#ffffcc;" | Ice cream 
+|Butter    || style="font-style: italic; color: green;" | Ice cream 
 |}
