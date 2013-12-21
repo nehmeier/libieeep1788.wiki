@@ -1,7 +1,0 @@
-{| 
-|Orange    ||Apple
-|-
-|Bread     ||Pie
-|-
-|Butter    || style="font-style: italic; color: green;" | Ice cream 
-|}
