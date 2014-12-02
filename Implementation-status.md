@@ -1,4 +1,4 @@
-## §12.12 Required operations
+### §12.12 Required operations
 
 | Section  | Description                           | Status | Comment                                   | 
 |----------|---------------------------------------|--------|-------------------------------------------|
@@ -16,7 +16,7 @@
 | 12.12.12 | Reduction operations                  |        |                                           |
 
 
-## $12.13 Recommended operations
+### $12.13 Recommended operations
 
 | Section | Description                         | Status | Comment                                    | 
 |---------|-------------------------------------|--------|--------------------------------------------|
