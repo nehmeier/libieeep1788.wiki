@@ -19,8 +19,8 @@
 | 12.12.7  | Constructors                          | 0.1.0  |                                           |
 | 12.12.8  | Numeric functions of intervals        |        |                                           |
 | 12.12.9  | Boolean functions of intervals        |        |                                           |
-| 12.12.10 | Interval type conversions             |        |                                           |
-| 12.12.11 | Operations on/with decorations        |        |                                           |
+| 12.12.10 | Interval type conversions             | 0.1.0  |                                           |
+| 12.12.11 | Operations on/with decorations        | 0.1.0  |                                           |
 | 12.12.12 | Reduction operations                  |        |                                           |
 
 
@@ -40,9 +40,9 @@
 
 | Section | Description                         | Status | Comment                                    | 
 |---------|-------------------------------------|--------|--------------------------------------------|
-| 13.2    |  Input                              |        |                                            |
-| 13.3    |  Output                             |        |                                            |
-| 13.4    |  Exact text representation          |        |                                            |
+| 13.2    |  Input                              | 0.1.0  |                                            |
+| 13.3    |  Output                             | 0.1.0  |                                            |
+| 13.4    |  Exact text representation          | 0.1.0  | an exact text representation can be produced by the use of the provided IO manipulators  |
 
 
 ### §14 Level 3 
