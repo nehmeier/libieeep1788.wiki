@@ -16,7 +16,7 @@
 | 12.12.12 | Reduction operations                  |        |                                           |
 
 
-### $12.13 Recommended operations
+### §12.13 Recommended operations
 
 | Section | Description                         | Status | Comment                                    | 
 |---------|-------------------------------------|--------|--------------------------------------------|
@@ -26,3 +26,20 @@
 | 12.13.4 |  Extended interval comparisons      |        |                                            |
 | 12.13.5 |  Exact reduction operations         |        |                                            |
      
+
+
+### §13 Input and output of intervals 
+
+| Section | Description                         | Status | Comment                                    | 
+|---------|-------------------------------------|--------|--------------------------------------------|
+| 13.2    |  Input                              |        |                                            |
+| 13.3    |  Output                             |        |                                            |
+| 13.4    |  Exact text representation          |        |                                            |
+
+
+### §14 Level 3 
+
+| Section | Description                                | Status | Comment                             | 
+|---------|--------------------------------------------|--------|-------------------------------------|
+| 14.4    |  Interchange representations and encodings |        |                                     |
+  
