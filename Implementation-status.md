@@ -1,3 +1,10 @@
+## §12 Level 2
+
+| Section  | Description       | Status | Comment                                   | 
+|----------|-------------------|--------|-------------------------------------------|
+| 12.1.1   | Types and formats | 0.1.0  | IEEE 754 conforming (float, double, long double) inf-sup bare and decorated interval |
+
+
 ### §12.12 Required operations
 
 | Section  | Description                           | Status | Comment                                   | 
