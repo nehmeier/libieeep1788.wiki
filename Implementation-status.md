@@ -3,13 +3,14 @@
 | Section  | Description       | Status | Comment                                   | 
 |----------|-------------------|--------|-------------------------------------------|
 | 12.1.1   | Types and formats | 0.1.0  | IEEE 754 conforming (float, double, long double) inf-sup bare and decorated interval |
+| 12.1.3   | Exception behavior | 0.1.0 |                                           |
 
 
 ### §12.12 Required operations
 
 | Section  | Description                           | Status | Comment                                   | 
 |----------|---------------------------------------|--------|-------------------------------------------|
-| 12.12.1  | Interval constants                    |        |                                           |
+| 12.12.1  | Interval constants                    | 0.1.0  |                                           |
 | 12.12.2  | Forward-mode elementary functions     |        |                                           |
 | 12.12.3  | Two-output division                   |        |                                           |
 | 12.12.4  | Reverse-mode elementary functions     |        |                                           |
