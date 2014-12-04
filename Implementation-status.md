@@ -17,7 +17,7 @@
 | 12.12.5  | Cancellative addition and subtraction |        |                                           |
 | 12.12.6  | Set operations                        |        |                                           |
 | 12.12.7  | Constructors                          | 0.1.0  |                                           |
-| 12.12.8  | Numeric functions of intervals        |        |                                           |
+| 12.12.8  | Numeric functions of intervals        | 0.1.0  |                                           |
 | 12.12.9  | Boolean functions of intervals        | 0.1.0  |                                           |
 | 12.12.10 | Interval type conversions             | 0.1.0  |                                           |
 | 12.12.11 | Operations on/with decorations        | 0.1.0  |                                           |
