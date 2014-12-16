@@ -14,7 +14,7 @@
 | 12.12.2  | Forward-mode elementary functions     | 0.1.0  |                                           |
 | 12.12.3  | Two-output division                   |   -    |                                           |
 | 12.12.4  | Reverse-mode elementary functions     |   -    |                                           |
-| 12.12.5  | Cancellative addition and subtraction |   -    |                                           |
+| 12.12.5  | Cancellative addition and subtraction | 0.1.0  |                                           |
 | 12.12.6  | Set operations                        | 0.1.0  |                                           |
 | 12.12.7  | Constructors                          | 0.1.0  |                                           |
 | 12.12.8  | Numeric functions of intervals        | 0.1.0  |                                           |
