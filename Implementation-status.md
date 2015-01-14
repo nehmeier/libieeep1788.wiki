@@ -13,7 +13,7 @@
 | 12.12.1  | Interval constants                    | 0.1.0  |                                           |
 | 12.12.2  | Forward-mode elementary functions     | 0.1.0  |                                           |
 | 12.12.3  | Two-output division                   | 0.1.0  |                                           |
-| 12.12.4  | Reverse-mode elementary functions     | 0.1.0  | pow_rev1, pow_rev2, atan2_rev1 and atan2_rev2 missing |
+| 12.12.4  | Reverse-mode elementary functions     | 0.1.0  | pow_rev1, pow_rev2, atan2_rev1 and atan2_rev2 are missing |
 | 12.12.5  | Cancellative addition and subtraction | 0.1.0  |                                           |
 | 12.12.6  | Set operations                        | 0.1.0  |                                           |
 | 12.12.7  | Constructors                          | 0.1.0  |                                           |
