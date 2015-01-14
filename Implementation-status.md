@@ -31,7 +31,7 @@
 | 12.13.1 |  Forward-mode elementary functions  |   -    |                                            |
 | 12.13.2 |  Slope functions                    |   -    |                                            |
 | 12.13.3 |  Boolean functions of intervals     | 0.1.0  |                                            |
-| 12.13.4 |  Extended interval comparisons      |   -    |                                            |
+| 12.13.4 |  Extended interval comparisons      | 0.1.0  |                                            |
 | 12.13.5 |  Exact reduction operations         |   -    |                                            |
      
 
