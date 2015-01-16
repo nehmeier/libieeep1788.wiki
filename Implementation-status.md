@@ -21,7 +21,7 @@
 | 12.12.9  | Boolean functions of intervals        | 0.1.0  |                                           |
 | 12.12.10 | Interval type conversions             | 0.1.0  |                                           |
 | 12.12.11 | Operations on/with decorations        | 0.1.0  |                                           |
-| 12.12.12 | Reduction operations                  | 0.1.0  | Only a rudimentary implementation without flag handling and olny with some basic tests |
+| 12.12.12 | Reduction operations                  | 0.1.0  | Only a rudimentary implementation without flag handling and only with some basic tests |
 
 
 ### §12.13 Recommended operations
